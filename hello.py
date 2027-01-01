@@ -15,3 +15,8 @@ b = 20
 print(a)
 print(b)
 print(a + b)
+price = 99.50
+temperature = 28.5
+
+print(price)
+print(temperature)
