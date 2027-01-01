@@ -3,3 +3,10 @@ print("My name is Divya")
 print("I am learning Python")
 
 print("My goal is to master Python")
+name = "Divya"
+age = 19
+course = "AI and ML"
+
+print(name)
+print(age)
+print(course)
