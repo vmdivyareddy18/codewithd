@@ -20,3 +20,4 @@ temperature = 28.5
 
 print(price)
 print(temperature)
+first_name = "Divya"
