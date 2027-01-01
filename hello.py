@@ -9,4 +9,9 @@ course = "AI and ML"
 
 print(name)
 print(age)
-print(course)
+print(course)a = 10
+b = 20
+
+print(a)
+print(b)
+print(a + b)
