@@ -26,3 +26,5 @@ full_name = first_name + " " + last_name
 
 print(full_name)
 print(full_name)
+last_name = "Reddy"
+full_name = first_name + " " + last_name
